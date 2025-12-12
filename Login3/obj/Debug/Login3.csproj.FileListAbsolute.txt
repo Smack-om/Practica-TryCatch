@@ -1,0 +1,7 @@
+C:\Users\student.POLCOL\source\repos\Login3\bin\Debug\Login3.exe.config
+C:\Users\student.POLCOL\source\repos\Login3\bin\Debug\Login3.exe
+C:\Users\student.POLCOL\source\repos\Login3\bin\Debug\Login3.pdb
+C:\Users\student.POLCOL\source\repos\Login3\obj\Debug\Login3.csproj.AssemblyReference.cache
+C:\Users\student.POLCOL\source\repos\Login3\obj\Debug\Login3.csproj.CoreCompileInputs.cache
+C:\Users\student.POLCOL\source\repos\Login3\obj\Debug\Login3.exe
+C:\Users\student.POLCOL\source\repos\Login3\obj\Debug\Login3.pdb

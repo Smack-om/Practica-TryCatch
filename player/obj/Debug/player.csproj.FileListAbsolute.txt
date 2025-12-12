@@ -1,0 +1,7 @@
+C:\Users\student.POLCOL\source\repos\player\bin\Debug\player.exe.config
+C:\Users\student.POLCOL\source\repos\player\bin\Debug\player.exe
+C:\Users\student.POLCOL\source\repos\player\bin\Debug\player.pdb
+C:\Users\student.POLCOL\source\repos\player\obj\Debug\player.csproj.AssemblyReference.cache
+C:\Users\student.POLCOL\source\repos\player\obj\Debug\player.csproj.CoreCompileInputs.cache
+C:\Users\student.POLCOL\source\repos\player\obj\Debug\player.exe
+C:\Users\student.POLCOL\source\repos\player\obj\Debug\player.pdb
